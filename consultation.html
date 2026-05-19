@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Consultation Booking — Luke Anthony Law Firm</title>
+  <meta name="description" content="Book a consultation with Luke Anthony Law Firm using our interactive booking system for legal guidance and strategy." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="loader" id="loader">
+    <div class="loader-ring"></div>
+    <p>Elevating legal counsel...</p>
+  </div>
+  <div class="page-shell" id="pageShell">
+    <header class="site-header" data-header>
+      <div class="brand-logo">
+        <span class="logo-mark">LA</span>
+        <div>
+          <p>Luke Anthony Law Firm</p>
+          <small>Justice. Integrity. Results.</small>
+        </div>
+      </div>
+      <nav class="nav-bar" aria-label="Primary navigation">
+        <button class="mobile-toggle" aria-label="Open navigation" id="navToggle">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="practice.html">Practice Areas</a></li>
+          <li><a href="attorneys.html">Attorneys</a></li>
+          <li><a href="consultation.html" class="active">Consultation</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+    </header>
+    <div class="progress-bar" id="progressBar" aria-hidden="true"></div>
+    <main>
+      <section class="hero hero-consultation">
+        <div class="hero-copy container fade-up">
+          <span class="eyebrow">Consultation Booking</span>
+          <h1>Schedule a confidential session with expert counsel</h1>
+          <p>Use our booking system to reserve a consultation with the attorney best suited to your matter.</p>
+        </div>
+      </section>
+
+      <section class="section booking-section fade-up">
+        <div class="grid-2">
+          <div class="booking-panel glass-card">
+            <div class="booking-stepper">
+              <span class="active">1</span>
+              <span>2</span>
+              <span>3</span>
+            </div>
+            <form id="bookingForm">
+              <div class="form-step active" data-step="1">
+                <label for="attorneySelect">Attorney</label>
+                <select id="attorneySelect" required>
+                  <option value="">Select attorney</option>
+                  <option value="Olivia Bennett">Olivia Bennett</option>
+                  <option value="Daniel Brooks">Daniel Brooks</option>
+                  <option value="Sophia Turner">Sophia Turner</option>
+                  <option value="James Walker">James Walker</option>
+                </select>
+                <label for="caseType">Case Type</label>
+                <select id="caseType" required>
+                  <option value="">Select case type</option>
+                  <option value="Corporate Law">Corporate Law</option>
+                  <option value="Criminal Defense">Criminal Defense</option>
+                  <option value="Family Law">Family Law</option>
+                  <option value="Immigration Law">Immigration Law</option>
+                  <option value="Civil Litigation">Civil Litigation</option>
+                </select>
+                <label>Urgency Level</label>
+                <div class="urgency-options">
+                  <label><input type="radio" name="urgency" value="Standard" required /> Standard</label>
+                  <label><input type="radio" name="urgency" value="Priority" /> Priority</label>
+                  <label><input type="radio" name="urgency" value="Emergency" /> Emergency</label>
+                </div>
+              </div>
+              <div class="form-step" data-step="2">
+                <label for="bookingDate">Choose Date</label>
+                <input type="date" id="bookingDate" required />
+                <label for="bookingTime">Select Time Slot</label>
+                <select id="bookingTime" required>
+                  <option value="">Select a time</option>
+                  <option>09:00 AM</option>
+                  <option>11:00 AM</option>
+                  <option>01:00 PM</option>
+                  <option>03:00 PM</option>
+                  <option>05:00 PM</option>
+                </select>
+                <label for="notes">Case Notes</label>
+                <textarea id="notes" rows="5" placeholder="Briefly describe your case"></textarea>
+              </div>
+              <div class="form-step" data-step="3">
+                <label for="evidenceUpload">Upload documents</label>
+                <input type="file" id="evidenceUpload" aria-label="Upload files" />
+                <div class="summary-card">
+                  <h3>Booking Summary</h3>
+                  <p id="summaryText">Review your selected attorney, case type, and appointment details before confirming.</p>
+                </div>
+              </div>
+              <div class="form-actions">
+                <button type="button" class="button button-secondary" id="prevStep">Previous</button>
+                <button type="button" class="button button-primary" id="nextStep">Continue</button>
+              </div>
+            </form>
+          </div>
+          <aside class="booking-preview glass-card fade-left">
+            <h2>Booking Preview</h2>
+            <p>Our team will contact you to confirm your appointment and ensure your matter receives immediate attention.</p>
+            <div class="preview-metrics">
+              <div><strong>24h</strong><span>Response time</span></div>
+              <div><strong>100%</strong><span>Confidentiality</span></div>
+              <div><strong>Expert</strong><span>Legal advisors</span></div>
+            </div>
+            <button class="button button-outlined" id="confirmBooking">Confirm Booking</button>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-brand">
+        <p>Luke Anthony Law Firm</p>
+        <small>Justice. Integrity. Results.</small>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="contact.html">Contact</a>
+        <a href="about.html">About</a>
+      </div>
+      <div class="footer-meta">
+        <p>Contact: <a href="mailto:Agentroland24peck@gmail.com">Agentroland24peck@gmail.com</a> | Phone: 656-226-1324</p>
+      </div>
+    </footer>
+  </div>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+  <div class="notification" id="notification" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>

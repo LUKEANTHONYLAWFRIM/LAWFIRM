@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Attorneys — Luke Anthony Law Firm</title>
+  <meta name="description" content="Browse our elite attorneys at Luke Anthony Law Firm and connect with expert counsel across corporate, criminal, family, immigration, and litigation law." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="loader" id="loader">
+    <div class="loader-ring"></div>
+    <p>Elevating legal counsel...</p>
+  </div>
+  <div class="page-shell" id="pageShell">
+    <header class="site-header" data-header>
+      <div class="brand-logo">
+        <span class="logo-mark">LA</span>
+        <div>
+          <p>Luke Anthony Law Firm</p>
+          <small>Justice. Integrity. Results.</small>
+        </div>
+      </div>
+      <nav class="nav-bar" aria-label="Primary navigation">
+        <button class="mobile-toggle" aria-label="Open navigation" id="navToggle">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="practice.html">Practice Areas</a></li>
+          <li><a href="attorneys.html" class="active">Attorneys</a></li>
+          <li><a href="consultation.html">Consultation</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+    </header>
+    <div class="progress-bar" id="progressBar" aria-hidden="true"></div>
+    <main>
+      <section class="hero hero-attorneys">
+        <div class="hero-copy container fade-up">
+          <span class="eyebrow">Elite counsel for every matter</span>
+          <h1>Our attorneys are dedicated to your success</h1>
+          <p>Each attorney brings decades of experience, specialized expertise, and a premium focus on client outcomes.</p>
+        </div>
+      </section>
+
+      <section class="section search-section fade-up">
+        <div class="section-head">
+          <span>Attorney Search</span>
+          <h2>Find the right legal advisor for your case</h2>
+        </div>
+        <div class="search-panel glass-card">
+          <input type="search" id="attorneySearch" placeholder="Search by name, specialty or keyword" aria-label="Search attorneys" />
+          <select id="attorneyFilter" aria-label="Filter attorney category">
+            <option value="all">All Specialties</option>
+            <option value="corporate">Corporate</option>
+            <option value="criminal">Criminal</option>
+            <option value="family">Family</option>
+            <option value="immigration">Immigration</option>
+            <option value="civil">Civil Litigation</option>
+          </select>
+        </div>
+      </section>
+
+      <section class="section attorney-grid" id="attorneyGrid">
+        <article class="attorney-card" data-category="corporate">
+          <div class="avatar avatar-large">OB</div>
+          <h3>Olivia Bennett</h3>
+          <p>Corporate Lawyer</p>
+          <p>Offers high-level advisory for mergers, governance, and commercial strategy.</p>
+          <div class="attorney-meta">
+            <span>18 yrs experience</span>
+            <span>Certified Corporate Counsel</span>
+          </div>
+          <div class="tag-list">
+            <span>Board Advisory</span><span>Contracts</span><span>Due Diligence</span>
+          </div>
+          <div class="card-actions">
+            <a href="contact.html" class="button button-sm">Contact</a>
+            <a href="consultation.html" class="button button-outlined">Schedule</a>
+          </div>
+        </article>
+        <article class="attorney-card" data-category="criminal">
+          <div class="avatar avatar-large">DB</div>
+          <h3>Daniel Brooks</h3>
+          <p>Criminal Defense Attorney</p>
+          <p>Leads defense strategies for sensitive investigations and trials.</p>
+          <div class="attorney-meta">
+            <span>20 yrs experience</span>
+            <span>Trial Litigation Specialist</span>
+          </div>
+          <div class="tag-list">
+            <span>Defense</span><span>Negotiation</span><span>Evidence</span>
+          </div>
+          <div class="card-actions">
+            <a href="contact.html" class="button button-sm">Contact</a>
+            <a href="consultation.html" class="button button-outlined">Schedule</a>
+          </div>
+        </article>
+        <article class="attorney-card" data-category="immigration">
+          <div class="avatar avatar-large">ST</div>
+          <h3>Sophia Turner</h3>
+          <p>Immigration Specialist</p>
+          <p>Guides families and executives through complex global immigration matters.</p>
+          <div class="attorney-meta">
+            <span>16 yrs experience</span>
+            <span>Immigration Law Fellow</span>
+          </div>
+          <div class="tag-list">
+            <span>Residency</span><span>Visas</span><span>Compliance</span>
+          </div>
+          <div class="card-actions">
+            <a href="contact.html" class="button button-sm">Contact</a>
+            <a href="consultation.html" class="button button-outlined">Schedule</a>
+          </div>
+        </article>
+        <article class="attorney-card" data-category="civil">
+          <div class="avatar avatar-large">JW</div>
+          <h3>James Walker</h3>
+          <p>Civil Litigation Expert</p>
+          <p>Delivering successful outcomes in disputes and damages recovery.</p>
+          <div class="attorney-meta">
+            <span>19 yrs experience</span>
+            <span>Civil Trial Advocate</span>
+          </div>
+          <div class="tag-list">
+            <span>Litigation</span><span>Arbitration</span><span>Claims</span>
+          </div>
+          <div class="card-actions">
+            <a href="contact.html" class="button button-sm">Contact</a>
+            <a href="consultation.html" class="button button-outlined">Schedule</a>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-brand">
+        <p>Luke Anthony Law Firm</p>
+        <small>Justice. Integrity. Results.</small>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="practice.html">Practice Areas</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-meta">
+        <p>Contact: <a href="mailto:Agentroland24peck@gmail.com">Agentroland24peck@gmail.com</a> | Phone: 656-226-1324</p>
+      </div>
+    </footer>
+  </div>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+  <div class="notification" id="notification" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
